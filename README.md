@@ -12,10 +12,10 @@
 
 ### about me
 
-- **Go Backend Developer** with production experience *(ex-intern at T-Bank)*
+- **Go Backend Developer** with production experience
 - 4th-year student at **Moscow Aviation Institute** *(Applied Mathematics)*
 - Strong background in **Algorithms, Applied Math & CS**
--  **Also familiar with:** `C`, `Python (ML/Stats)`
+-  **Also familiar with:** `C`, `Python`
 
 ---
 
