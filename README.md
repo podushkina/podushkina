@@ -14,7 +14,6 @@
 
 - **Go Junior Backend Developer** with production experience
 - 4th-year student at **Moscow Aviation Institute** *(Applied Mathematics)*
-- Strong background in **Algorithms, Applied Math & CS**
 -  **Also familiar with:** `C`, `Python`
 
 ---
