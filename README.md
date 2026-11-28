@@ -12,9 +12,9 @@
 
 ### about me
 
-- **Go Junior Backend Developer** with production experience
-- 4th-year student at **Moscow Aviation Institute** *(Applied Mathematics)*
--  **Also familiar with:** `C`, `Python`
+- Go Junior Backend Developer with production experience
+- 4th-year student at Moscow Aviation Institute *(Applied Mathematics)*
+-  Also familiar with: `C`, `Python`
 
 ---
 
