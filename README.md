@@ -56,13 +56,6 @@
 
 ---
 
-### fun
-
-- Professional dancer outside dev life  
-- Focused, structured, and never boring
-
----
-
 ### reach me
 
 [![Telegram](https://img.shields.io/badge/@podushkina-FF92AC?style=flat-square&logo=telegram&logoColor=black)](https://t.me/podushkinaa)
